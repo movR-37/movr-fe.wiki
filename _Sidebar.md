@@ -15,7 +15,7 @@
 <ul> 
 <li>[[UI Mockups]]</li>
 <li>[[Software Quality Assurance Plan]]</li>
-<li>[[Key decisions|Key-Decisions-Deliverable-4]]</li>
+<li>[[Key decisions|Key Decisions]]</li>
 </ul>
     </ul>
   </li>
