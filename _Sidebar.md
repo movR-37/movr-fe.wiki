@@ -10,7 +10,7 @@
 <li>[[Use Cases|Use-Cases]]</li>
 </ul>
 <ul> 
-<li>[[Architecture model]]</li>
+<li>[[Architecture]]</li>
 </ul>
 <ul> 
 <li>[[UI Mockups]]</li>
