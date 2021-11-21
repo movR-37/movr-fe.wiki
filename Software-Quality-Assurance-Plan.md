@@ -38,7 +38,7 @@ Login a User then logout, check if user is still logged in.
 
 **Test:** submitMoverReview()
 
-String textual review, tutor email, date, start time, end time
+String textual review, email, date, start time, end time
 
 submit NULL variables => FAIL
 
