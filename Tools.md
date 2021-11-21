@@ -1,4 +1,6 @@
-In this project we aim to use the **MERN** stack - MongoDB, Express, React, Node.js - Stack to build our complete web application. 
+In this project we aim to use the **MERN** stack - MongoDB, Express, React, Node.js - Stack to build our complete web application.
+
+![](https://i.imgur.com/Z8P4okY.png)
 
 **MongoDB**
 
