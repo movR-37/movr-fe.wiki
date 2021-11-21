@@ -11,7 +11,6 @@
 </ul>
 <ul> 
 <li>[[Architecture model]]</li>
-<li>[[Key decisions]]</li>
 </ul>
 <ul> 
 <li>[[UI Mockups]]</li>
